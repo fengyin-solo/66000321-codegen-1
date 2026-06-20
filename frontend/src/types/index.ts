@@ -45,3 +45,20 @@ export interface MoleculeData {
   atoms: Atom3D[]
   bonds: Bond3D[]
 }
+
+export interface ResearchFolder {
+  id: string
+  name: string
+  description: string
+  createdAt: number
+}
+
+export interface FavoriteEntry {
+  id: string
+  folderId: string
+  moleculeId: number
+  addedAt: number
+  note: string
+}
+
+export type FavoriteViewMode = 'list' | '3d' | 'props'
